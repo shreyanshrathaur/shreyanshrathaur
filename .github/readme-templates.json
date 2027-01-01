@@ -1,0 +1,31 @@
+{
+  "about": "Settings for the daily README refresh. Publish again from README Templates to change them.",
+  "version": 1,
+  "template": "islet",
+  "readmeSha": "1b8c8f608d5541e6672324cd1a1192f010d6c335",
+  "fields": {
+    "name": "Shreyansh Rathaur",
+    "headline": "Full-stack builder & open-source contributor. Shipping fixes across CNCF, PSF, Wikimedia & AI tooling.",
+    "location": "Banda, India",
+    "intro": "I build clean, fast web apps with TypeScript, JavaScript, and Python — and spend my time contributing small, well-tested pull requests upstream across Cloud Native (CNCF), Python (PSF), Wikimedia, and AI/ML repositories.",
+    "now": "Contributing toward GSoC & LFX tracks across Meshery, Wikimedia Commons Android, Hugging Face, Mermaid, Supabase, and Nextcloud.",
+    "website": "https://devcraze.vercel.app/",
+    "email": "shreyrathaur69@gmail.com",
+    "links": [
+      { "id": "x", "value": "Shreyanshfire" }
+    ],
+    "sponsorWall": false,
+    "sponsorBadge": false,
+    "templateData": {
+      "islet": {
+        "signoff": "Fair winds. Come back soon."
+      }
+    },
+    "featured": [
+      "Periodic-Table-Got-Easy",
+      "Foodelns",
+      "Shreyansh-npm",
+      "Crypto-Tracker"
+    ]
+  }
+}
