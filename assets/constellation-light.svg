@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" width="1200" height="500" role="img" aria-label="Open Source Impact Constellation showing merged and active pull requests by Shreyansh Rathaur">
+  <defs>
+    <linearGradient id="cbg-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <radialGradient id="chub-light" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="cround-light">
+      <rect x="1" y="1" width="1198" height="498" rx="18"/>
+    </clipPath>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      @keyframes slow-spin {
+        to { stroke-dashoffset: -140; }
+      }
+      .ring-anim { animation: slow-spin 34s linear infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cround-light)">
+    <rect x="0" y="0" width="1200" height="500" fill="url(#cbg-light)"/>
+    <circle cx="400" cy="260" r="245" fill="url(#chub-light)"/>
+
+    <!-- Header bar -->
+    <text x="36" y="34" class="mono" font-size="11.5" font-weight="700" letter-spacing="1.4" fill="#475569">OSS IMPACT CONSTELLATION</text>
+    <text x="278" y="34" class="mono" font-size="11.5" fill="#64748B">·  3 merged  ·  8 active across 10 upstream projects</text>
+    <line x1="36" y1="48" x2="1164" y2="48" stroke="#E2E8F0" stroke-width="1"/>
+
+    <!-- Orbital rings -->
+    <circle cx="400" cy="260" r="188" fill="none" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="4 8" opacity="0.55" class="ring-anim"/>
+    <circle cx="400" cy="260" r="108" fill="none" stroke="#059669" stroke-width="1" stroke-opacity="0.32"/>
+
+    <!-- Ring tags -->
+    <text x="400" y="62" text-anchor="middle" class="mono" font-size="9.5" letter-spacing="1.4" fill="#64748B" opacity="0.8">OUTER ORBIT · ACTIVE</text>
+    <text x="400" y="388" text-anchor="middle" class="mono" font-size="9.5" letter-spacing="1.4" fill="#059669" opacity="0.85">INNER ORBIT · MERGED</text>
+
+    <!-- Spokes -->
+    <line x1="400" y1="260" x2="400.0" y2="152.0" stroke="#059669" stroke-width="1.3" stroke-opacity="0.45"/><line x1="400" y1="260" x2="491.6" y2="317.2" stroke="#059669" stroke-width="1.3" stroke-opacity="0.45"/><line x1="400" y1="260" x2="308.4" y2="317.2" stroke="#059669" stroke-width="1.3" stroke-opacity="0.45"/><line x1="400" y1="260" x2="311.7" y2="94.0" stroke="#0284C7" stroke-width="1" stroke-dasharray="3 5" stroke-opacity="0.38"/><line x1="400" y1="260" x2="488.3" y2="94.0" stroke="#0284C7" stroke-width="1" stroke-dasharray="3 5" stroke-opacity="0.38"/><line x1="400" y1="260" x2="574.3" y2="189.6" stroke="#0284C7" stroke-width="1" stroke-dasharray="3 5" stroke-opacity="0.38"/><line x1="400" y1="260" x2="578.8" y2="318.1" stroke="#0284C7" stroke-width="1" stroke-dasharray="3 5" stroke-opacity="0.38"/><line x1="400" y1="260" x2="488.3" y2="426.0" stroke="#0284C7" stroke-width="1" stroke-dasharray="3 5" stroke-opacity="0.38"/><line x1="400" y1="260" x2="311.7" y2="426.0" stroke="#0284C7" stroke-width="1" stroke-dasharray="3 5" stroke-opacity="0.38"/><line x1="400" y1="260" x2="221.2" y2="318.1" stroke="#0284C7" stroke-width="1" stroke-dasharray="3 5" stroke-opacity="0.38"/><line x1="400" y1="260" x2="225.7" y2="189.6" stroke="#0284C7" stroke-width="1" stroke-dasharray="3 5" stroke-opacity="0.38"/>
+
+    <!-- Center hub node -->
+    <circle cx="400" cy="260" r="36" fill="#FFFFFF" stroke="#0284C7" stroke-width="2"/>
+    <circle cx="400" cy="260" r="42" fill="none" stroke="#0284C7" stroke-width="0.9" stroke-opacity="0.35"/>
+    <text x="400" y="258" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#0F172A">SR</text>
+    <text x="400" y="273" text-anchor="middle" class="mono" font-size="9" fill="#64748B">11 PRs</text>
+
+    <!-- Contribution nodes -->
+    <circle cx="400.0" cy="152.0" r="12" fill="#059669" opacity="0.14"/><circle cx="400.0" cy="152.0" r="6.5" fill="#059669" stroke="#F8FAFC" stroke-width="2"/><text x="400.0" y="134.0" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#0F172A">meshery/meshery</text><text x="400.0" y="147.0" text-anchor="middle" class="mono" font-size="10" fill="#059669">#27927 · CNCF</text><circle cx="491.6" cy="317.2" r="12" fill="#059669" opacity="0.14"/><circle cx="491.6" cy="317.2" r="6.5" fill="#059669" stroke="#F8FAFC" stroke-width="2"/><text x="505.6" y="322.2" text-anchor="start" class="sans" font-size="11.5" font-weight="700" fill="#0F172A">python/devguide</text><text x="505.6" y="335.2" text-anchor="start" class="mono" font-size="10" fill="#059669">#2013 · PSF</text><circle cx="308.4" cy="317.2" r="12" fill="#059669" opacity="0.14"/><circle cx="308.4" cy="317.2" r="6.5" fill="#059669" stroke="#F8FAFC" stroke-width="2"/><text x="294.4" y="322.2" text-anchor="end" class="sans" font-size="11.5" font-weight="700" fill="#0F172A">Django-CRM</text><text x="294.4" y="335.2" text-anchor="end" class="mono" font-size="10" fill="#059669">#1154 · Django</text><circle cx="311.7" cy="94.0" r="10.5" fill="#0284C7" opacity="0.12"/><circle cx="311.7" cy="94.0" r="5.5" fill="#FFFFFF" stroke="#0284C7" stroke-width="2.2"/><text x="299.7" y="86.0" text-anchor="end" class="sans" font-size="11" font-weight="600" fill="#0F172A">huggingface_hub</text><text x="299.7" y="98.5" text-anchor="end" class="mono" font-size="9.8" fill="#0284C7">#5720 · AI/ML</text><circle cx="488.3" cy="94.0" r="10.5" fill="#0284C7" opacity="0.12"/><circle cx="488.3" cy="94.0" r="5.5" fill="#FFFFFF" stroke="#0284C7" stroke-width="2.2"/><text x="500.3" y="86.0" text-anchor="start" class="sans" font-size="11" font-weight="600" fill="#0F172A">supabase/supabase</text><text x="500.3" y="98.5" text-anchor="start" class="mono" font-size="9.8" fill="#0284C7">#56210 · Postgres</text><circle cx="574.3" cy="189.6" r="10.5" fill="#0284C7" opacity="0.12"/><circle cx="574.3" cy="189.6" r="5.5" fill="#FFFFFF" stroke="#0284C7" stroke-width="2.2"/><text x="588.3" y="193.6" text-anchor="start" class="sans" font-size="11" font-weight="600" fill="#0F172A">mermaid-js/mermaid</text><text x="588.3" y="206.1" text-anchor="start" class="mono" font-size="9.8" fill="#0284C7">#9643 · TS</text><circle cx="578.8" cy="318.1" r="10.5" fill="#0284C7" opacity="0.12"/><circle cx="578.8" cy="318.1" r="5.5" fill="#FFFFFF" stroke="#0284C7" stroke-width="2.2"/><text x="592.8" y="322.1" text-anchor="start" class="sans" font-size="11" font-weight="600" fill="#0F172A">meshery/meshery</text><text x="592.8" y="334.6" text-anchor="start" class="mono" font-size="9.8" fill="#0284C7">#27933 · CNCF</text><circle cx="488.3" cy="426.0" r="10.5" fill="#0284C7" opacity="0.12"/><circle cx="488.3" cy="426.0" r="5.5" fill="#FFFFFF" stroke="#0284C7" stroke-width="2.2"/><text x="500.3" y="440.0" text-anchor="start" class="sans" font-size="11" font-weight="600" fill="#0F172A">apps-android-commons</text><text x="500.3" y="452.5" text-anchor="start" class="mono" font-size="9.8" fill="#0284C7">#7739 · Wikimedia</text><circle cx="311.7" cy="426.0" r="10.5" fill="#0284C7" opacity="0.12"/><circle cx="311.7" cy="426.0" r="5.5" fill="#FFFFFF" stroke="#0284C7" stroke-width="2.2"/><text x="299.7" y="440.0" text-anchor="end" class="sans" font-size="11" font-weight="600" fill="#0F172A">nextcloud/docs</text><text x="299.7" y="452.5" text-anchor="end" class="mono" font-size="9.8" fill="#0284C7">#16300 · Cloud</text><circle cx="221.2" cy="318.1" r="10.5" fill="#0284C7" opacity="0.12"/><circle cx="221.2" cy="318.1" r="5.5" fill="#FFFFFF" stroke="#0284C7" stroke-width="2.2"/><text x="207.2" y="322.1" text-anchor="end" class="sans" font-size="11" font-weight="600" fill="#0F172A">VirtusLab/git-machete</text><text x="207.2" y="334.6" text-anchor="end" class="mono" font-size="9.8" fill="#0284C7">#1830 · DevTools</text><circle cx="225.7" cy="189.6" r="10.5" fill="#0284C7" opacity="0.12"/><circle cx="225.7" cy="189.6" r="5.5" fill="#FFFFFF" stroke="#0284C7" stroke-width="2.2"/><text x="211.7" y="193.6" text-anchor="end" class="sans" font-size="11" font-weight="600" fill="#0F172A">letehaha/moneymatter</text><text x="211.7" y="206.1" text-anchor="end" class="mono" font-size="9.8" fill="#0284C7">#1079 · FinTech</text>
+
+    <!-- Vertical divider -->
+    <line x1="812" y1="68" x2="812" y2="474" stroke="#E2E8F0" stroke-width="1"/>
+
+    <!-- Right Sidebar: Legend + Domain Breakdown -->
+    <text x="848" y="84" class="mono" font-size="11" font-weight="700" letter-spacing="1.2" fill="#475569">SIGNAL STATUS</text>
+
+    <rect x="848" y="96" width="140" height="30" rx="8" fill="#ECFDF5" stroke="#059669" stroke-width="0.9" stroke-opacity="0.5"/>
+    <circle cx="866" cy="111" r="4.5" fill="#059669"/>
+    <text x="880" y="115" class="mono" font-size="11" font-weight="700" fill="#059669">MERGED (3)</text>
+
+    <rect x="1002" y="96" width="142" height="30" rx="8" fill="#F0F9FF" stroke="#0284C7" stroke-width="0.9" stroke-opacity="0.5"/>
+    <circle cx="1020" cy="111" r="4.5" fill="#FFFFFF" stroke="#0284C7" stroke-width="2"/>
+    <text x="1034" y="115" class="mono" font-size="11" font-weight="700" fill="#0284C7">ACTIVE (8)</text>
+
+    <!-- Domain bars -->
+    <text x="848" y="148" class="sans" font-size="12" font-weight="600" fill="#0F172A">Cloud Native &amp; Infra</text><text x="1144" y="148" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#059669">02 PRs</text><rect x="848" y="156" width="296" height="6" rx="3" fill="#E2E8F0"/><rect x="848" y="156" width="197" height="6" rx="3" fill="#059669" opacity="0.9"/><text x="848" y="175" class="mono" font-size="10" fill="#64748B">meshery (x2)</text><text x="848" y="198" class="sans" font-size="12" font-weight="600" fill="#0F172A">AI / ML &amp; Developer Tools</text><text x="1144" y="198" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#0284C7">02 PRs</text><rect x="848" y="206" width="296" height="6" rx="3" fill="#E2E8F0"/><rect x="848" y="206" width="197" height="6" rx="3" fill="#0284C7" opacity="0.9"/><text x="848" y="225" class="mono" font-size="10" fill="#64748B">huggingface_hub · git-machete</text><text x="848" y="248" class="sans" font-size="12" font-weight="600" fill="#0F172A">Backend &amp; Databases</text><text x="1144" y="248" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#0284C7">02 PRs</text><rect x="848" y="256" width="296" height="6" rx="3" fill="#E2E8F0"/><rect x="848" y="256" width="197" height="6" rx="3" fill="#0284C7" opacity="0.9"/><text x="848" y="275" class="mono" font-size="10" fill="#64748B">supabase · Django-CRM</text><text x="848" y="298" class="sans" font-size="12" font-weight="600" fill="#0F172A">Python &amp; Docs</text><text x="1144" y="298" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#059669">02 PRs</text><rect x="848" y="306" width="296" height="6" rx="3" fill="#E2E8F0"/><rect x="848" y="306" width="197" height="6" rx="3" fill="#059669" opacity="0.9"/><text x="848" y="325" class="mono" font-size="10" fill="#64748B">python/devguide · nextcloud</text><text x="848" y="348" class="sans" font-size="12" font-weight="600" fill="#0F172A">Frontend &amp; Diagrams</text><text x="1144" y="348" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#0284C7">01 PR</text><rect x="848" y="356" width="296" height="6" rx="3" fill="#E2E8F0"/><rect x="848" y="356" width="98" height="6" rx="3" fill="#0284C7" opacity="0.9"/><text x="848" y="375" class="mono" font-size="10" fill="#64748B">mermaid-js/mermaid</text><text x="848" y="398" class="sans" font-size="12" font-weight="600" fill="#0F172A">Mobile &amp; FinTech</text><text x="1144" y="398" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#0284C7">02 PRs</text><rect x="848" y="406" width="296" height="6" rx="3" fill="#E2E8F0"/><rect x="848" y="406" width="197" height="6" rx="3" fill="#0284C7" opacity="0.9"/><text x="848" y="425" class="mono" font-size="10" fill="#64748B">commons-android · moneymatter</text>
+
+    <!-- Bottom sidebar note -->
+    <line x1="848" y1="454" x2="1144" y2="454" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="848" y="474" class="mono" font-size="10" fill="#64748B">snapshot verified via github api · 2027-01-01</text>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="498" rx="18" fill="none" stroke="#CBD5E1" stroke-width="1.2"/>
+</svg>
