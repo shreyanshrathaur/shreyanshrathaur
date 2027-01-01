@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 112" width="960" height="112" role="img" aria-label="Say hello any time. github.com/shreyanshrathaur">
+  <defs><style>
+    .h { font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif; font-size: 22px; font-weight: 750; letter-spacing: -0.02em; }
+    .u { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; font-weight: 600; }
+    @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
+    .cur { animation: blink 1.6s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) { .cur { animation: none !important; } }
+  </style></defs>
+  <rect width="960" height="112" rx="20" fill="#111827" stroke="#243047"/>
+  <text x="480" y="50" class="h" fill="#eef2f9" text-anchor="middle">Say hello any time.</text>
+  <text x="480" y="78" class="u" fill="#60a5fa" text-anchor="middle">github.com/shreyanshrathaur<tspan class="cur"> _</tspan></text>
+</svg>
