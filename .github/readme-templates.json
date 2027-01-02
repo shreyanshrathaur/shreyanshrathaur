@@ -2,7 +2,7 @@
   "about": "Settings for the daily README refresh. Publish again from README Templates to change them.",
   "version": 1,
   "template": "islet",
-  "readmeSha": "54a1c0aca0976c2b13ecc826097b85956bdaf85b",
+  "readmeSha": "42716ef58cb68b8bd1ccc8e5474b4a7abc9f22c4",
   "fields": {
     "name": "Shreyansh Rathaur",
     "headline": "Full-stack builder & open-source contributor. Shipping fixes across CNCF, PSF, Wikimedia & AI tooling.",

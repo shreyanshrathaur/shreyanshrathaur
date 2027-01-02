@@ -1,7 +1,7 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/islet-hero-dark.svg">
-  <img alt="An isometric island for Shreyansh Rathaur, made of 365 tiles, one per day of the last year: 349 contributions on 37 active days. The summit is the best day, 50 on 19 July 2026. Buildings stand for Periodic-Table-Got-Easy, Shreyansh-npm, Crypto-Tracker, Foodelns." src="./assets/islet-hero-light.svg" width="100%">
+  <img alt="An isometric island for Shreyansh Rathaur, made of 365 tiles, one per day of the last year: 372 contributions on 38 active days. The summit is the best day, 50 on 19 July 2026. Buildings stand for Periodic-Table-Got-Easy, Shreyansh-npm, Crypto-Tracker, Foodelns." src="./assets/islet-hero-light.svg" width="100%">
 </picture>
 </p>
 
@@ -18,7 +18,7 @@ I build clean, fast web apps with TypeScript, JavaScript, and Python — and spe
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/islet-panel-dark.svg">
-  <img alt="Contributions by month: FEB 0, MAR 3, APR 5, MAY 13, JUN 19, JUL 231, AUG 2, SEP 2, OCT 0, NOV 41, DEC 21, JAN 12. Languages: HTML 41%, TypeScript 37%, JavaScript 15%, CSS 6%." src="./assets/islet-panel-light.svg" width="100%">
+  <img alt="Contributions by month: FEB 0, MAR 3, APR 5, MAY 13, JUN 19, JUL 231, AUG 2, SEP 2, OCT 0, NOV 41, DEC 21, JAN 35. Languages: HTML 41%, TypeScript 37%, JavaScript 15%, CSS 6%." src="./assets/islet-panel-light.svg" width="100%">
 </picture>
 </p>
 
